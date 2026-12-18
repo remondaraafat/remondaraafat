@@ -16,9 +16,9 @@
 - 🌍 Arabic (native) · English (Upper-Intermediate, CEFR B2 · Duolingo English Test 115/160)
 
 ## 🔧 Tech
-**Backend:** C# · ASP.NET Core · Entity Framework Core · SQL Server · PostgreSQL · SignalR · MediatR
-**Frontend & mobile:** Angular · React · Flutter / Dart · TypeScript · Tailwind CSS
-**Practices & tools:** Clean / Onion Architecture · CQRS · DDD · Design Patterns · xUnit · Docker · GitHub Actions · Azure
+- **Backend:** C# · ASP.NET Core · Entity Framework Core · SQL Server · PostgreSQL · SignalR · MediatR
+- **Frontend & mobile:** Angular · React · Flutter / Dart · TypeScript · Tailwind CSS
+- **Practices & tools:** Clean / Onion Architecture · CQRS · DDD · Design Patterns · xUnit · Docker · GitHub Actions · Azure
 
 ## 📂 Featured projects
 
